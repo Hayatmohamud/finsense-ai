@@ -1,0 +1,33 @@
+Best Model: TF-IDF + Linear SVC
+
+Confusion Matrix [Negative, Neutral, Positive]:
+[[ 82  29  10]
+ [ 26 488  61]
+ [ 15  98 159]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative     0.6667    0.6777    0.6721       121
+     Neutral     0.7935    0.8487    0.8202       575
+    Positive     0.6913    0.5846    0.6335       272
+
+    accuracy                         0.7531       968
+   macro avg     0.7172    0.7036    0.7086       968
+weighted avg     0.7489    0.7531    0.7492       968
+
+
+Error Analysis (Showing up to 8 of 239 misclassified test items):
+1. Actual=Positive | Predicted=Neutral | Text="( adpnews ) - nov 9 , 2009 - four companies have agreed to buy for a combined sek 5.9 billion ( usd 854m-eur 571.8 m ) all drug stores offered for sale as part of the restructuring of swedish stated-owned pharmacy monopoly apoteket ab , t"
+2. Actual=Neutral | Predicted=Negative | Text="at 10.58 am , outokumpu declined 2.74 pct to 24.87 eur , while the omx helsinki 25 was 0.55 pct higher at 2,825.14 and the omx helsinki added 0.64 pct to 9,386.89 ."
+3. Actual=Neutral | Predicted=Negative | Text="sales fell abroad but increased in finland ."
+4. Actual=Positive | Predicted=Neutral | Text="this new representation extends comptel 's global presence to a total of 18 countries , serving over 250 customers in over 80 countries worldwide ."
+5. Actual=Positive | Predicted=Neutral | Text="in the asia-pacific region , visa wave is available in malaysia , taiwan and south korea and will be expanded to japan and southeast asia this year , jung added ."
+6. Actual=Positive | Predicted=Neutral | Text="european traffic grew nearly 30 % ."
+7. Actual=Neutral | Predicted=Negative | Text="finnish suominen corporation that makes wipes , nonwovens , and flexible packaging , has a plant near warsaw , in poland , that makes flexible packaging ."
+8. Actual=Positive | Predicted=Neutral | Text="the cl51 is designed to measure cloud base height and vertical visibility in all weather conditions , which makes it an ideal instrument for meteorological applications that rely on reliable cloud height detection ."
+
+Sanity Checks on New Unseen Sentences:
+- [Positive] Quarterly revenue rose 18% year-over-year and operating margins expanded strongly.
+- [Negative] The company warned of wider net losses and cut its full-year earnings guidance.
+- [Neutral] The board scheduled its annual general meeting for next Thursday in Helsinki.

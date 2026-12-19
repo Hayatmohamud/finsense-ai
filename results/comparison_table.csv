@@ -1,0 +1,4 @@
+Approach,CV Macro F1,Test Accuracy,Test Macro F1,F1 (Negative),F1 (Neutral),F1 (Positive),Best Params
+TF-IDF + Linear SVC,0.7374,0.7531,0.7086,0.6721,0.8202,0.6335,"{'clf__C': 0.5, 'clf__class_weight': 'balanced'}"
+TF-IDF + Logistic Regression,0.7262,0.7428,0.7026,0.6614,0.8097,0.6365,"{'clf__C': 2.0, 'clf__class_weight': 'balanced'}"
+TF-IDF + Multinomial Naive Bayes,0.6499,0.7149,0.632,0.5673,0.8078,0.521,{'clf__alpha': 0.1}
